@@ -51,3 +51,5 @@ the output directory. Two runs write the same bytes.
 ## License
 
 MIT — see `LICENSE`.
+
+Model radar-2 dijelaskan di [docs/MODEL.md](docs/MODEL.md).
